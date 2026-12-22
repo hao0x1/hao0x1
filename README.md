@@ -10,7 +10,7 @@ HEY!!! I'm currently in Grade 12, and I build things that fly, fight and talk.
       A 5-inch drone and a 1/14 RC car that drive and fly as one.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/hao0x1/BUBBLEGUM-combat-robot"><img src="img/bubblegum-combat.jpg" alt="White and blue combat robot with a forked lifting arm"></a><br>
+      <a href="https://github.com/hao0x1/BUBBLEGUM-combat-robot"><img src="img/bubblegum-version-3.jpg" alt="BUBBLEGUM version 3 from above with the lid off, blue fingers around the front and sides"></a><br>
       <a href="https://github.com/hao0x1/BUBBLEGUM-combat-robot"><b>BUBBLEGUM combat robot</b></a><br>
       Second place in the Cambodian Combat Robotics League Open Division.
     </td>
