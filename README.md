@@ -1,6 +1,6 @@
 # Zhihao Wu
 
-I'm in Grade 12, and I build things that fly, fight and talk.
+HEY!!! I'm currently in Grade 12, and I build things that fly, fight and talk.
 
 <table>
   <tr>
