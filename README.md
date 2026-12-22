@@ -1,6 +1,6 @@
 # Zhihao Wu
 
-I'm a Grade 12 student. I build robots and aircraft, and the software that goes with them.
+I'm in Grade 12, and I build things that fly, fight and talk.
 
 <table>
   <tr>
@@ -40,20 +40,5 @@ I'm a Grade 12 student. I build robots and aircraft, and the software that goes 
     </td>
   </tr>
 </table>
-
-### Results
-
-| Year | Event | Result |
-| --- | --- | --- |
-| 2026 | NASA Space Apps Challenge, team of six | Global Nominee |
-| 2026 | WRO Future Engineers, Cambodia | 2nd place, qualified for the international final |
-| 2026 | Cambodian Combat Robotics League, Open Division | 2nd place |
-| 2026 | World Techlympics Cambodia Round, Senior Garuda Wings | 2nd place, team of two |
-| 2025 | Battle of Robo Warriors, Season 1 | 1st place and Best Design |
-| 2025 | Professor Tux Penguin Mathematics, Grade 9–10 | Champion |
-
-### Open source
-
-Three of my pull requests have been merged: a [bug fix](https://github.com/kaelzhang/node-ignore/pull/170) and a [Windows test](https://github.com/kaelzhang/node-ignore/pull/172) in node-ignore, the `.gitignore` library that ESLint and Prettier use, and a [bug fix](https://github.com/focus-trap/focus-trap/pull/2041) in focus-trap.
 
 More photos and older projects are on [my website](https://zhihao-wu-portfolio.netlify.app).
