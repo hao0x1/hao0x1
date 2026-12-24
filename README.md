@@ -41,4 +41,4 @@ HEY!!! I'm currently in Grade 12, and I build things that fly, fight and talk.
   </tr>
 </table>
 
-More photos and older projects are on [my website](https://zhihao-wu-portfolio.netlify.app).
+More photos and older projects are on [my website](https://zhihao-wu.com).
