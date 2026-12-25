@@ -12,14 +12,14 @@ HEY!!! I'm currently in Grade 12, and I build things that fly, fight and talk.
     <td width="50%" valign="top">
       <a href="https://github.com/hao0x1/BUBBLEGUM-combat-robot"><img src="img/bubblegum-version-3.jpg" alt="BUBBLEGUM version 3 from above with the lid off, blue fingers around the front and sides"></a><br>
       <a href="https://github.com/hao0x1/BUBBLEGUM-combat-robot"><b>BUBBLEGUM combat robot</b></a><br>
-      Second place in the Cambodian Combat Robotics League Open Division.
+      Combat robots with a lifting arm. Version 2 came second in the Cambodian Combat Robotics League, Open Division. The picture shows version 3.
     </td>
   </tr>
   <tr>
     <td valign="top">
       <a href="https://github.com/hao0x1/rc-plane-telemetry"><img src="img/rc-plane.jpg" alt="A motion sensor held at an angle, with the horizon on the laptop tilting with it"></a><br>
-      <a href="https://github.com/hao0x1/rc-plane-telemetry"><b>RC plane telemetry</b></a><br>
-      A live cockpit display for a 3D-printed plane, over Bluetooth.
+      <a href="https://github.com/hao0x1/rc-plane-telemetry"><b>Glass Cockpit</b></a><br>
+      A live flight display for a 3D-printed RC plane, over Bluetooth.
     </td>
     <td valign="top">
       <a href="https://github.com/hao0x1/BUBBLEGUM-WRO-2026"><img src="img/wro-car.jpg" alt="Self-driving car with red wheels on a practice mat"></a><br>
@@ -31,7 +31,7 @@ HEY!!! I'm currently in Grade 12, and I build things that fly, fight and talk.
     <td valign="top">
       <a href="https://github.com/hao0x1/LynxTTS"><img src="img/lynxtts.jpg" alt="LynxTTS home page"></a><br>
       <a href="https://github.com/hao0x1/LynxTTS"><b>LynxTTS</b></a><br>
-      Text to speech for Khmer, English and Chinese. Live on the web and iOS with 450+ users.
+      Text to speech for Khmer, Chinese and English. Live on the web, iPhone and iPad with 450+ users.
     </td>
     <td valign="top">
       <a href="https://github.com/hao0x1/MOONDA"><img src="img/moonda.jpg" alt="MOONDA showing the Moon with place names"></a><br>
