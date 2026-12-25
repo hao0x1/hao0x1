@@ -34,9 +34,9 @@ HEY!!! I'm currently in Grade 12, and I build things that fly, fight and talk.
       Text to speech for Khmer, Chinese and English. Live on the web, iPhone and iPad with 450+ users.
     </td>
     <td valign="top">
-      <a href="https://github.com/hao0x1/MOONDA"><img src="img/moonda.jpg" alt="MOONDA showing the Moon with place names"></a><br>
+      <a href="https://github.com/hao0x1/MOONDA"><img src="img/moonda.jpg" alt="MOONDA showing the whole Moon with Malapert Massif picked, 97% sunlight and Earth in view on all 14 days"></a><br>
       <a href="https://github.com/hao0x1/MOONDA"><b>MOONDA</b></a><br>
-      A 3D map for choosing a landing site on the Moon. Global Nominee in NASA Space Apps 2026.
+      A 3D map for choosing a landing site on the Moon. Global Nominee at NASA Space Apps 2026, one of 3 teams nominated from 55 in Phnom Penh.
     </td>
   </tr>
 </table>
